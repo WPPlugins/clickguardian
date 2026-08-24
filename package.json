@@ -1,0 +1,12 @@
+{
+	"name": "clickguardian-plugin",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Build tooling for the ClickGuardian admin UI. Rebuilds admin/build/index.js from the React source in admin/app/. See readme.txt § Source code and build tools.",
+	"scripts": {
+		"build": "wp-scripts build --webpack-src-dir=admin/app --output-path=admin/build"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "^32.1.0"
+	}
+}

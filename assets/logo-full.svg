@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 40" role="img" aria-label="ClickGuardian">
+  <g fill="currentColor">
+    <!-- Shield mark -->
+    <path d="M20 4 7 8.8v10.4C7 27.3 13 34.6 20 36.5c7-1.9 13-9.2 13-17.3V8.8L20 4Zm-1.3 24.4-7.2-7.2 2.6-2.6 4.6 4.6L28 13.9l2.6 2.6-11.9 11.9Z" fill="#2CBBAD"/>
+    <!-- Wordmark: ClickGuardian -->
+    <text x="44" y="27" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="700" font-size="18" fill="#1e2240">ClickGuardian</text>
+  </g>
+</svg>

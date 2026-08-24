@@ -1,0 +1,24 @@
+# Copyright (C) 2026 ClickGuardian
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: ClickGuardian 1.0.0\n"
+"Report-Msgid-Bugs-To: https://clickguardian.ai/support\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: clickguardian\n"
+
+#: includes/class-clickguardian-admin.php
+msgid "ClickGuardian"
+msgstr ""
+
+#: includes/class-clickguardian-admin.php
+msgid "Settings"
+msgstr ""
+
+#: includes/class-clickguardian-rest.php
+msgid "Invalid project ID format."
+msgstr ""
