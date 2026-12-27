@@ -1,6 +1,6 @@
 {
 	"name": "clickguardian-plugin",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"private": true,
 	"description": "Build tooling for the ClickGuardian admin UI. Rebuilds admin/build/index.js from the React source in admin/app/. See readme.txt § Source code and build tools.",
 	"scripts": {

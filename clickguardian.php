@@ -1,11 +1,10 @@
 <?php
 /**
  * Plugin Name:       ClickGuardian — Click Fraud Protection
- * Plugin URI:        https://clickguardian.ai/integrations
+ * Plugin URI:        https://clickguardian.ai/integrations/wordpress
  * Description:       Detect and block click fraud on your PPC campaigns. Paste your Project ID to start protecting your ad spend.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.3
- * Tested up to:      7.0
  * Requires PHP:      7.4
  * Author:            ClickGuardian
  * Author URI:        https://clickguardian.ai
@@ -18,7 +17,7 @@
  */
 defined( 'ABSPATH' ) || exit;
 
-define( 'CLICKGUARDIAN_VERSION', '1.0.0' );
+define( 'CLICKGUARDIAN_VERSION', '1.0.1' );
 define( 'CLICKGUARDIAN_FILE', __FILE__ );
 define( 'CLICKGUARDIAN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'CLICKGUARDIAN_URL', plugin_dir_url( __FILE__ ) );

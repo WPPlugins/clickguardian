@@ -2,17 +2,19 @@
 Contributors: clickguardian
 Tags: click fraud, ppc, google ads, security, analytics
 Requires at least: 6.3
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Detect and block click fraud on your Google Ads, Meta, and Microsoft Ads campaigns. Paste your Project ID and start protecting ad spend in minutes.
+Detect and block click fraud on your Google Ads campaigns, with Microsoft Ads covered too. Paste your Project ID and protect ad spend in minutes.
 
 == Description ==
 
 ClickGuardian analyses visitor behaviour, device signals and form interactions to identify fraudulent clicks, bots, and fake leads hitting your paid campaigns.
+
+Full details: https://clickguardian.ai/integrations/wordpress
 
 This plugin injects the ClickGuardian tracking script into your site and gives you a clean WordPress admin UI to configure it — no theme editing, no header code pasting.
 
@@ -20,14 +22,14 @@ This plugin injects the ClickGuardian tracking script into your site and gives y
 
 * One-field setup — paste your `proj_XXX` Project ID and go.
 * Master on/off switch for tracking.
-* Lead / form signal detection with built-in integrations for Gravity Forms, WPForms, and Contact Form 7.
+* Lead / form signal detection (beta, off by default) with built-in integrations for Gravity Forms, WPForms, and Contact Form 7.
 * Exclude logged-in admins and any other user roles from tracking.
 * Exclude specific URL paths (with wildcards).
 * Test Connection button verifies your Project ID is accepted by the ingest API.
 * Regional ingest (EU / US / Global) for latency-sensitive sites.
 * Cookieless by design — no consent banner required for fraud prevention (GDPR Art 6(1)(f)).
 
-**Requires a ClickGuardian account.** You can sign up and create a project at https://app.clickguardian.ai.
+**Requires a ClickGuardian account.** You can sign up at https://clickguardian.ai and create a project at https://app.clickguardian.ai.
 
 == External services ==
 
@@ -94,10 +96,17 @@ Yes. The tracker is a standard `<script>` tag in the page head; caching layers d
 
 == Changelog ==
 
+= 1.0.1 =
+* Lead / form signal detection is now a beta feature and is off by default. Sites that already have it switched on are not changed.
+* Updated plugin homepage and listing copy.
+
 = 1.0.0 =
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Lead / form signal detection is now marked beta and is off by default on new installs.
 
 = 1.0.0 =
 Initial release.

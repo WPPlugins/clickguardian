@@ -26,8 +26,8 @@ export default function TrackingTab( { settings, save, saving } ) {
 						onChange={ ( v ) => set( 'enabled', v ) }
 					/>
 					<ToggleControl
-						label={ __( 'Lead / form signal detection', 'clickguardian' ) }
-						help={ __( 'Analyse form submissions for bot patterns (paste-only fills, honeypots, resubmissions).', 'clickguardian' ) }
+						label={ __( 'Lead / form signal detection (beta)', 'clickguardian' ) }
+						help={ __( 'Beta feature, off by default. Looks at how forms are filled in to spot bot patterns (paste-only fills, honeypots). What visitors type is not collected, and card, bank and password fields are ignored. To use it, ask ClickGuardian support to turn it on for your site as well.', 'clickguardian' ) }
 						checked={ local.lead_detection }
 						onChange={ ( v ) => set( 'lead_detection', v ) }
 					/>

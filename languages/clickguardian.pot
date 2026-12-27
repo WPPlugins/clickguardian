@@ -2,23 +2,343 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: ClickGuardian 1.0.0\n"
-"Report-Msgid-Bugs-To: https://clickguardian.ai/support\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-27T17:25:28+00:00\n"
+"Project-Id-Version: ClickGuardian — Click Fraud Protection 1.0.1\n"
+"Report-Msgid-Bugs-To: https://clickguardian.ai/support\n"
 "X-Domain: clickguardian\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
-#: includes/class-clickguardian-admin.php
+#. Plugin Name of the plugin
+#: clickguardian.php:3
+msgid "ClickGuardian — Click Fraud Protection"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: clickguardian.php:4
+msgid "https://clickguardian.ai/integrations/wordpress"
+msgstr ""
+
+#. Description of the plugin
+#: clickguardian.php:5
+msgid "Detect and block click fraud on your PPC campaigns. Paste your Project ID to start protecting your ad spend."
+msgstr ""
+
+#. Author of the plugin
+#: clickguardian.php:9
+#: includes/class-clickguardian-admin.php:22
+#: includes/class-clickguardian-admin.php:23
 msgid "ClickGuardian"
 msgstr ""
 
-#: includes/class-clickguardian-admin.php
+#. Author URI of the plugin
+#: clickguardian.php:10
+msgid "https://clickguardian.ai"
+msgstr ""
+
+#: includes/class-clickguardian-admin.php:75
 msgid "Settings"
 msgstr ""
 
-#: includes/class-clickguardian-rest.php
+#: includes/class-clickguardian-rest.php:70
 msgid "Invalid project ID format."
+msgstr ""
+
+#: admin/app/App.jsx:35
+#: admin/build/index.js:1
+msgid "Settings saved."
+msgstr ""
+
+#: admin/app/App.jsx:54
+#: admin/build/index.js:1
+msgid "Setup"
+msgstr ""
+
+#: admin/app/App.jsx:55
+#: admin/app/tabs/TrackingTab.jsx:21
+#: admin/build/index.js:1
+msgid "Tracking"
+msgstr ""
+
+#: admin/app/App.jsx:56
+#: admin/app/tabs/ExclusionsTab.jsx:34
+#: admin/build/index.js:1
+msgid "Exclusions"
+msgstr ""
+
+#: admin/app/App.jsx:57
+#: admin/build/index.js:1
+msgid "Forms"
+msgstr ""
+
+#: admin/app/components/Header.jsx:9
+#: admin/build/index.js:1
+msgid "Pro"
+msgstr ""
+
+#: admin/app/components/Header.jsx:9
+#: admin/build/index.js:1
+msgid "Free"
+msgstr ""
+
+#: admin/app/components/Header.jsx:10
+#: admin/build/index.js:1
+#, js-format
+msgid "v%s"
+msgstr ""
+
+#: admin/app/components/StatusCard.jsx:5
+#: admin/build/index.js:1
+msgid "Paused"
+msgstr ""
+
+#: admin/app/components/StatusCard.jsx:6
+#: admin/build/index.js:1
+msgid "Misconfigured"
+msgstr ""
+
+#: admin/app/components/StatusCard.jsx:7
+#: admin/build/index.js:1
+msgid "Active"
+msgstr ""
+
+#: admin/app/components/StatusCard.jsx:18
+#: admin/build/index.js:1
+msgid "Never"
+msgstr ""
+
+#: admin/app/components/StatusCard.jsx:23
+#: admin/build/index.js:1
+msgid "Status"
+msgstr ""
+
+#: admin/app/components/StatusCard.jsx:28
+#: admin/build/index.js:1
+msgid "Last tested"
+msgstr ""
+
+#: admin/app/components/StatusCard.jsx:30
+#: admin/build/index.js:1
+msgid "Plugin"
+msgstr ""
+
+#: admin/app/components/StatusCard.jsx:32
+#: admin/build/index.js:1
+msgid "WordPress"
+msgstr ""
+
+#: admin/app/components/StatusCard.jsx:34
+#: admin/build/index.js:1
+msgid "PHP"
+msgstr ""
+
+#: admin/app/components/StatusCard.jsx:44
+#: admin/build/index.js:1
+msgid "View data in ClickGuardian →"
+msgstr ""
+
+#: admin/app/tabs/ExclusionsTab.jsx:37
+#: admin/build/index.js:1
+msgid "Don’t track logged-in administrators"
+msgstr ""
+
+#: admin/app/tabs/ExclusionsTab.jsx:38
+#: admin/build/index.js:1
+msgid "Recommended. Keeps your own traffic out of fraud analysis."
+msgstr ""
+
+#: admin/app/tabs/ExclusionsTab.jsx:43
+#: admin/build/index.js:1
+msgid "Exclude other user roles"
+msgstr ""
+
+#: admin/app/tabs/ExclusionsTab.jsx:58
+#: admin/build/index.js:1
+msgid "Exclude URL paths"
+msgstr ""
+
+#: admin/app/tabs/ExclusionsTab.jsx:62
+#: admin/build/index.js:1
+msgid "One path per line. Use * as a wildcard. Example: /thank-you, /checkout/*"
+msgstr ""
+
+#: admin/app/tabs/ExclusionsTab.jsx:67
+#: admin/app/tabs/FormsTab.jsx:58
+#: admin/app/tabs/SetupTab.jsx:73
+#: admin/app/tabs/TrackingTab.jsx:68
+#: admin/build/index.js:1
+msgid "Saving…"
+msgstr ""
+
+#: admin/app/tabs/ExclusionsTab.jsx:67
+#: admin/app/tabs/FormsTab.jsx:58
+#: admin/app/tabs/SetupTab.jsx:73
+#: admin/app/tabs/TrackingTab.jsx:68
+#: admin/build/index.js:1
+msgid "Save"
+msgstr ""
+
+#: admin/app/tabs/FormsTab.jsx:20
+#: admin/build/index.js:1
+msgid "Form plugin integrations"
+msgstr ""
+
+#: admin/app/tabs/FormsTab.jsx:22
+#: admin/build/index.js:1
+msgid "When enabled, ClickGuardian tags submissions from these plugins as lead events so your dashboard can score lead quality."
+msgstr ""
+
+#: admin/app/tabs/FormsTab.jsx:27
+#: admin/build/index.js:1
+msgid "No supported form plugins detected. Install Gravity Forms, WPForms, or Contact Form 7 to enable these hooks."
+msgstr ""
+
+#: admin/app/tabs/FormsTab.jsx:40
+#: admin/build/index.js:1
+msgid "Detected on this site."
+msgstr ""
+
+#: admin/app/tabs/FormsTab.jsx:41
+#: admin/build/index.js:1
+msgid "Not installed."
+msgstr ""
+
+#: admin/app/tabs/SetupTab.jsx:25
+#: admin/build/index.js:1
+msgid "Connection confirmed. Tracker will report to this project."
+msgstr ""
+
+#: admin/app/tabs/SetupTab.jsx:26
+#: admin/build/index.js:1
+msgid "Ingest accepted the request but the project ID was not recognised. Check your dashboard."
+msgstr ""
+
+#: admin/app/tabs/SetupTab.jsx:39
+#: admin/build/index.js:1
+msgid "Connect your project"
+msgstr ""
+
+#: admin/app/tabs/SetupTab.jsx:41
+#: admin/build/index.js:1
+msgid "Paste the Project ID from your ClickGuardian dashboard. It looks like "
+msgstr ""
+
+#: admin/app/tabs/SetupTab.jsx:45
+#: admin/build/index.js:1
+msgid "Project ID"
+msgstr ""
+
+#: admin/app/tabs/SetupTab.jsx:49
+#: admin/build/index.js:1
+msgid "Expected format: proj_ followed by 8–16 alphanumeric characters."
+msgstr ""
+
+#: admin/app/tabs/SetupTab.jsx:54
+#: admin/build/index.js:1
+msgid "Ingest region"
+msgstr ""
+
+#: admin/app/tabs/SetupTab.jsx:58
+#: admin/build/index.js:1
+msgid "Auto (recommended)"
+msgstr ""
+
+#: admin/app/tabs/SetupTab.jsx:61
+#: admin/build/index.js:1
+msgid "Global"
+msgstr ""
+
+#: admin/app/tabs/SetupTab.jsx:63
+#: admin/build/index.js:1
+msgid "Choose the closest region for lowest tracking latency."
+msgstr ""
+
+#: admin/app/tabs/SetupTab.jsx:82
+#: admin/build/index.js:1
+msgid "Testing…"
+msgstr ""
+
+#: admin/app/tabs/SetupTab.jsx:82
+#: admin/build/index.js:1
+msgid "Test connection"
+msgstr ""
+
+#: admin/app/tabs/SetupTab.jsx:86
+#: admin/build/index.js:1
+msgid "Coming soon: connect your ClickGuardian account and pick a project from a dropdown."
+msgstr ""
+
+#: admin/app/tabs/SetupTab.jsx:89
+#: admin/build/index.js:1
+msgid "Connect with ClickGuardian"
+msgstr ""
+
+#: admin/app/tabs/SetupTab.jsx:91
+#: admin/build/index.js:1
+msgid "Coming soon"
+msgstr ""
+
+#: admin/app/tabs/TrackingTab.jsx:23
+#: admin/build/index.js:1
+msgid "Enable tracking"
+msgstr ""
+
+#: admin/app/tabs/TrackingTab.jsx:24
+#: admin/build/index.js:1
+msgid "Master switch. When off, no tracker is injected into your site."
+msgstr ""
+
+#: admin/app/tabs/TrackingTab.jsx:29
+#: admin/build/index.js:1
+msgid "Lead / form signal detection (beta)"
+msgstr ""
+
+#: admin/app/tabs/TrackingTab.jsx:30
+#: admin/build/index.js:1
+msgid "Beta feature, off by default. Looks at how forms are filled in to spot bot patterns (paste-only fills, honeypots). What visitors type is not collected, and card, bank and password fields are ignored. To use it, ask ClickGuardian support to turn it on for your site as well."
+msgstr ""
+
+#: admin/app/tabs/TrackingTab.jsx:35
+#: admin/build/index.js:1
+msgid "Debug mode"
+msgstr ""
+
+#: admin/app/tabs/TrackingTab.jsx:36
+#: admin/build/index.js:1
+msgid "Logs tracker activity to the browser console. Leave off in production."
+msgstr ""
+
+#: admin/app/tabs/TrackingTab.jsx:41
+#: admin/build/index.js:1
+msgid "Signal categories"
+msgstr ""
+
+#: admin/app/tabs/TrackingTab.jsx:43
+#: admin/build/index.js:1
+msgid "Disable individual signal categories only if you have a specific reason. All enabled is the recommended default for fraud detection accuracy."
+msgstr ""
+
+#: admin/app/tabs/TrackingTab.jsx:46
+#: admin/build/index.js:1
+msgid "Mouse / click signals"
+msgstr ""
+
+#: admin/app/tabs/TrackingTab.jsx:51
+#: admin/build/index.js:1
+msgid "Keyboard signals"
+msgstr ""
+
+#: admin/app/tabs/TrackingTab.jsx:56
+#: admin/build/index.js:1
+msgid "Form interaction signals"
+msgstr ""
+
+#: admin/app/tabs/TrackingTab.jsx:61
+#: admin/build/index.js:1
+msgid "Technical / device signals"
 msgstr ""

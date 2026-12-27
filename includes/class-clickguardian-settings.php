@@ -18,7 +18,10 @@ class Clickguardian_Settings {
 			'enabled'           => true,
 			'region'            => 'auto',
 			'debug'             => false,
-			'lead_detection'    => true,
+			// Beta, and off unless the site owner turns it on. It was on by
+			// default in 1.0.0; a site that already saved its settings keeps
+			// whatever it saved, because on_activate() stores the full set.
+			'lead_detection'    => false,
 			'features'          => [
 				'mouse'     => true,
 				'keyboard'  => true,
